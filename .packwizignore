@@ -9,10 +9,8 @@ publish/
 .uploads.json
 drafts/
 
-# Agent files: Claude Code settings and the vendored skills
+# Agent files: Claude Code settings
 .claude/
-vendor/
-.gitmodules
 
 # Configs of mods no longer in the pack
 config/researchd-*
