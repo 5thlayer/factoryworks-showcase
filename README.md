@@ -1,6 +1,6 @@
 # FactoryWorks Showcase
 
-This is the hand-made modpack to showcase all my [FactoryWorks](https://github.com/5thlayer/factoryworks) mods in one place.
+This is the hand-made modpack to showcase all my FactoryWorks mods, [listed below](#the-suite), in one place.
 I have added the usual performance/QOL mods along with some well known tech mods released for Minecraft 26.1.2.
 
 Install it from [CurseForge](https://www.curseforge.com/minecraft/modpacks/factoryworks-showcase).
